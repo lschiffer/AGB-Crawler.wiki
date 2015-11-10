@@ -34,7 +34,7 @@ Wir rechnen mit 8 Arbeitswochen.
 
 # Mögliche Probleme
 
-* Das HTML kann unterschiedliche strukturiert sein. Das kann zu Problemen
+* Das HTML kann unterschiedlich strukturiert sein. Das kann zu Problemen
   beim Erstellen der XML-Struktur führen.
 * Teilweise niedrige sprachliche Qualität der AGBs
 * eventuelle Schwierigkeiten, Permissions zu crawlen (Javascript, PopUps)
