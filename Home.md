@@ -1,10 +1,3 @@
-# Mitglieder
-
-Enrico Reich
-Svende Landwehrkamp
-Lena Schiffer
-Janos Borst
-
 # Arbeitsschritte
 
 Wir rechnen mit 8 Arbeitswochen.
