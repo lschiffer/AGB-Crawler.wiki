@@ -39,14 +39,14 @@ Wir rechnen mit 8 Arbeitswochen.
 * falls Ausgabedatei noch nicht existiert, erstelle sie mit allen nötigen Feldern, ansonsten wird die bestehende Datenbank aktualisiert
 * Felder der Eingabedatenbank: app_id, url, permissions
 * Parsen der Webseiten nacheinander: HTML -> XML (_bs4_)
-** hole HTML (_urllib_)
-** beachte nur utf-8 codierte Webseiten und nur den Body
-** entferne ungewollte Tags
-** führe Split an folgenden Tags durch: h3, h2, h1, strong
-** beachte nur Paragraphen mit mehr als 10 Zeichen (zähle leere Paragraphen) und DSEs mit einer Gesamtlänge ab 100 Zeichen
+  * hole HTML (_urllib_)
+  * beachte nur utf-8 codierte Webseiten und nur den Body
+  * entferne ungewollte Tags
+  * führe Split an folgenden Tags durch: h3, h2, h1, strong
+  * beachte nur Paragraphen mit mehr als 10 Zeichen (zähle leere Paragraphen) und DSEs mit einer Gesamtlänge ab 100 Zeichen
 * schreibe Daten in Ausgabedatenbank
-** app_id, url, permissions (aus Eingabedatenbank)
-** crawler_name, storename (Kommandezeile (optional))
-** text_crawlddate, text_raw, text_xml (Ergebnis des Parsens)
-** empty_text_count (Fehlerwert vom Parsen)
-** language, contains_keywords, text_xml_trimmed (autocheck, noch nicht integriert)
+  * app_id, url, permissions (aus Eingabedatenbank)
+  * crawler_name, storename (Kommandezeile (optional))
+  * text_crawlddate, text_raw, text_xml (Ergebnis des Parsens)
+  * empty_text_count (Fehlerwert vom Parsen)
+  * language, contains_keywords, text_xml_trimmed (autocheck, noch nicht integriert)
