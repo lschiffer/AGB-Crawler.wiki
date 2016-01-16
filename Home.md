@@ -50,3 +50,10 @@ Wir rechnen mit 8 Arbeitswochen.
   * text_crawlddate, text_raw, text_xml (Ergebnis des Parsens)
   * empty_text_count (Fehlerwert vom Parsen)
   * language, contains_keywords, text_xml_trimmed (autocheck, noch nicht integriert)
+
+## Entfernen ungewollter Tags
+
+* entferne Tags mit ungewolltem Namen (script, comment, footer, nav, ...)
+* entferne Tags mit bestimmtem Text als Inhalt (back to top, view full policy)
+* entferne tags mit bestimmten Keywords als id/class
+  * entferne Tags mit Keywords menu/sidebar nur, wenn sie kurz sind
